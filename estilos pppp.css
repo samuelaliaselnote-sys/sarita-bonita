@@ -1,0 +1,133 @@
+/* 🌈 Fondo con degradado original y compatibilidad completa */
+body {
+  background: #EECDA3;  /* fallback para navegadores antiguos */
+  background: -webkit-linear-gradient(to right, #EF629F, #EECDA3);
+  background: linear-gradient(to right, #EF629F, #EECDA3);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+/* 🌸 Contenedor general (sin fondo blanco, solo centrado y con márgenes) */
+.contenedor {
+  max-width: 700px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* 🩵 Títulos */
+h1 {
+  color: rgb(86, 43, 165);
+  font-size: 2.5em;
+  font-style: italic;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.8);
+}
+
+h2 {
+  color: #7030a0;
+  margin-top: 30px;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.6);
+}
+
+h3 {
+  color: #333;
+  font-weight: normal;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.5);
+}
+
+/* 📝 Texto */
+p {
+  color: #222;
+  font-size: 1.1em;
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 12px;
+  border-radius: 10px;
+  backdrop-filter: blur(3px);
+}
+
+/* 🎵 Botones de Spotify */
+.cancion a {
+  color: white;
+  background-color: #1DB954;
+  padding: 10px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.cancion a:hover {
+  background-color: #24d160;
+  transform: scale(1.05);
+}
+
+/* 🎧 Icono Spotify */
+.cancion img {
+  width: 28px;
+  vertical-align: middle;
+  margin-left: 6px;
+  transition: transform 0.6s ease, filter 0.4s ease;
+  border-radius: 50%;
+}
+
+.cancion img:hover {
+  transform: rotate(360deg) scale(1.2);
+  filter: brightness(1.5) drop-shadow(0 0 10px #1DB954);
+}
+
+/* 💕 Imagen decorativa */
+.melody {
+  width: 130px;
+  mix-blend-mode: multiply;
+  margin: 20px auto;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.melody:hover {
+  transform: scale(1.1);
+}
+
+/* 📱 Adaptación para teléfonos */
+@media (max-width: 600px) {
+  body {
+    background: #EECDA3;
+    background: -webkit-linear-gradient(to bottom, #EF629F, #EECDA3);
+    background: linear-gradient(to bottom, #EF629F, #EECDA3);
+  }
+
+  .contenedor {
+    width: 90%;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.4em;
+  }
+
+  p {
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .melody {
+    width: 100px;
+  }
+
+  .cancion a {
+    padding: 8px 14px;
+    font-size: 0.9em;
+  }
+}
